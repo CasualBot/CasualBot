@@ -9,15 +9,10 @@ Besides programming I love to play video games 🎮, build Gundam models (Gunpla
 
 I'm trying to get more in to open-source coding / projects to spend more time at home / free time programming to help better my skills.
 
-## 📚 What I'm Learning:
-* [ ] **Rust - Hands-on learning and Game Development with rust**
-* [ ] **C++ - Game Development**
-* [ ] **French! - Je m'appelle Shawn!**
-
-## How to get ahold of me! 
-
-- 🐦[@thepyro_tv](https://twitter.com/ThePyro_TV)
-- 👔 [LinkedIn](https://www.linkedin.com/in/shawn-bernard-wpg/)
+## 📚 What I'm up to: 
+* [ ] **Hobby Game Development**
+* [ ] **Being a dad**
+* [ ] **The Witcher 3: The Wild Hunt**
 
 <!--
 **CasualBot/CasualBot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
