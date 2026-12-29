@@ -11,19 +11,19 @@ Hi, I'm Shawn (He/Him). I build web apps, developer tools and small games, mostl
 
 That's my dog Bonnie up there with me, goggles and all.
 
-<img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/package.svg" width="64" height="64" align="left" alt="">
+<a href="https://github.com/CasualBot/jest-sonar-reporter"><img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/package.svg" width="64" align="left" alt="jest-sonar-reporter"></a>
 
 **[jest-sonar-reporter](https://github.com/CasualBot/jest-sonar-reporter)**<br>
 Jest results in SonarQube. Over 5 million downloads.
 <br clear="left">
 
-<img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/game.svg" width="64" height="64" align="left" alt="">
+<a href="https://idle-js.pages.dev/"><img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/game.svg" width="64" align="left" alt="idle-js"></a>
 
 **[idle-js](https://idle-js.pages.dev/)**<br>
 A free idle shooter I made. It runs in your browser.
 <br clear="left">
 
-<img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/blog.svg" width="64" height="64" align="left" alt="">
+<a href="https://shawnbernard.dev/blog"><img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/blog.svg" width="64" align="left" alt="My blog"></a>
 
 **[My blog](https://shawnbernard.dev/blog)**<br>
 Mostly about building things with AI.
