@@ -1,30 +1,37 @@
-## CasualBot 
-> If the 🐶 from "Up 🎈" was a person
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/hero-light.svg" width="100%" alt="CasualBot, a small orange robot in a toque, walks a snowy prairie with a Saint Bernard in goggles. A squirrel shows up and they both stop to stare.">
+</picture>
+</p>
 
-Hi 👋 I'm Shawn (He/Him). 
+> If the dog from "Up" was a person
 
-I'm primarily a frontend developer, specializing in Javascript/Typescript, from the cold snowy central lands of Canada. 
+Hi, I'm Shawn (He/Him). I build web apps, developer tools and small games, mostly in TypeScript, from the cold snowy middle of Canada.
 
-Besides programming I love to play video games 🎮, build Gundam models (Gunpla) 🤖, and chill with my dog Bonnie 🐶.
+That's my dog Bonnie up there with me, goggles and all.
 
-I'm trying to get more in to open-source coding / projects to spend more time at home / free time programming to help better my skills.
+<img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/package.svg" width="64" height="64" align="left" alt="">
 
-## 📚 What I'm up to: 
-* [ ] **Hobby Game Development**
-* [ ] **Being a dad**
-* [ ] **The Witcher 3: The Wild Hunt**
+**[jest-sonar-reporter](https://github.com/CasualBot/jest-sonar-reporter)**<br>
+Jest results in SonarQube. Over 5 million downloads.
+<br clear="left">
 
-<!--
-**CasualBot/CasualBot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/game.svg" width="64" height="64" align="left" alt="">
 
-Here are some ideas to get you started:
+**[idle-js](https://idle-js.pages.dev/)**<br>
+A free idle shooter I made. It runs in your browser.
+<br clear="left">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://raw.githubusercontent.com/CasualBot/CasualBot/main/assets/blog.svg" width="64" height="64" align="left" alt="">
+
+**[My blog](https://shawnbernard.dev/blog)**<br>
+Mostly about building things with AI.
+<br clear="left">
+
+### What I'm up to
+
+- [ ] Hobby game development
+- [ ] Building Gunpla
+- [ ] Being a dad
+- [ ] The Witcher 3: Wild Hunt
